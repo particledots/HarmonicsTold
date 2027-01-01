@@ -5,7 +5,7 @@ phase modulation), led by chords, with locks, patterns and built-in movement. It
 the Make Noise soundhack tELHARMONIC. It is not a copy, contains no Make Noise or soundhack code or artwork, and is not
 affiliated with them. The module's manual was used only to understand what the controls do.
 
-Status: **milestone 1 (0.1.0) built; not yet tested in Logic.**
+Status: **finished (version 0.1.0).** Tested in Logic on both Macs: works.
 
 ## The panel
 
@@ -174,7 +174,8 @@ Fonts: Space Grotesk and Marcellus (SIL Open Font License, in `plugin/Fonts`).
 
 ## Plan
 
-1. **Milestone 1 (0.1.0)**: everything above, with the complete control list and the factory presets. No further milestone is planned.
+1. **Milestone 1 (0.1.0)**: everything above, with the complete control list and the factory presets. Tested on both
+   Macs: works. No further milestone is planned.
 
 ## Later (ideas, not built unless asked)
 
@@ -186,4 +187,14 @@ Fonts: Space Grotesk and Marcellus (SIL Open Font License, in `plugin/Fonts`).
 
 ## Test results
 
-Not yet tested in Logic.
+**0.1.0, 2026-12-31: works.** Tested in Logic by Bryn on both Macs (M4 Mac mini and the Intel Mac), build of commit cdb63d1 (Actions run
+53099763717). Reported: "all fine" for the whole test list, and no CPU overload or dropouts on either Mac. The list:
+
+1. Installing with the shared installer.
+2. Loading it: it sounds at once with no notes, and the window looks like the approved picture.
+3. Interval, Degree, Centroid and Flux turned slowly and fast: no clicks, no loud jumps.
+4. Locking harmonics by clicking the bars, and Clear.
+5. All 13 presets after Init.
+6. Spiraltone falls to the left of Interval's middle and rises to the right.
+7. Save and reopen: the locks and the zoom come back.
+8. Locked Choir with Logic's CPU meter open.
